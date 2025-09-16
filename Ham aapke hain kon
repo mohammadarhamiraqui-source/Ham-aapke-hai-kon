@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry 💜</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #fff0f6;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      color: #a020f0;
+      margin-top: 40px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 12px 20px;
+      background: #a020f0;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 500px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .hidden { display: none; }
+    img {
+      max-width: 250px;
+      margin: 10px;
+    }
+    .songs {
+      text-align: left;
+      margin: 20px auto;
+      max-width: 400px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .songs li {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hieieieieië, I’m Sorryyyyy 💜</h1>
+
+  <a class="btn" onclick="showLetter()">Read My Apology Letter</a>
+  <a class="btn" onclick="showSongs()">Songs Dedicated To You</a>
+  <a class="btn" onclick="showExtra()">Ham Aapke Hain Kon?</a>
+
+  <!-- Letter Section -->
+  <div id="letter" class="card hidden">
+    <h2>💌 Dear Kaleshi Aurat 💌</h2>
+    <p>I want to offer my sincerest apologies for the ways I have let you down.<br>
+    Please forgive me for my mistakes.</p>
+    <p>With all my love,<br><b>Ham Aapke Hain Kon</b></p>
+  </div>
+
+  <!-- Songs Section -->
+  <div id="songs" class="songs hidden">
+    <h2>🎶 Songs That Remind Me of You 🎶</h2>
+    <ul>
+      <li>💜 Dil Ka Jo Haal Hai</li>
+      <li>💜 If The World Was Ending</li>
+      <li>💜 Me Gustas Tu</li>
+    </ul>
+  </div>
+
+  <!-- Extra Section -->
+  <div id="extra" class="card hidden">
+    <h2>Ham Aapke Hain Kon?</h2>
+    <p><b>👉 Iska jawab aj raat call pe milega 💕</b></p>
+  </div>
+
+  <!-- Cute Images Section -->
+  <div class="card">
+    <img src="https://i.ibb.co/tKzKfhf/hellokitty-sad.png" alt="Kitty Sorry">
+    <p>I know I’ve been distant, and I’m truly sorry…</p>
+
+    <img src="https://i.ibb.co/Z8kHzfj/sadcat.jpg" alt="Sad Cat">
+    <p>I regret my careless mistakes and the pain they caused.</p>
+
+    <img src="https://i.ibb.co/bX5nNbn/batman-kitty.png" alt="Batman & Kitty">
+    <p>"This is us btw" 💕 <br> Don’t be angryyyyyy!</p>
+  </div>
+
+  <script>
+    function showLetter() {
+      document.getElementById("letter").classList.toggle("hidden");
+    }
+    function showSongs() {
+      document.getElementById("songs").classList.toggle("hidden");
+    }
+    function showExtra() {
+      document.getElementById("extra").classList.toggle("hidden");
+    }
+  </script>
+
+</body>
+</html>
